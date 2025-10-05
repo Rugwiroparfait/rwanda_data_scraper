@@ -1,0 +1,362 @@
+env
+.env.local
+.env.production
+.env.staging
+.env.*.local
+
+# ==============================================================================
+# PYTHON
+# ==============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+flood_env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ==============================================================================
+# DATABASES
+# ==============================================================================
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+flood_risk*.db
+test.db
+instance/*.db
+
+# PostgreSQL dumps
+*.sql
+*.dump
+
+# Database migrations (keep structure, ignore data)
+migrations/versions/*.py
+!migrations/versions/__init__.py
+alembic/versions/*.py
+!alembic/versions/__init__.py
+
+# ==============================================================================
+# MACHINE LEARNING & DATA
+# ==============================================================================
+# Trained models
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+models/*.pth
+models/*.onnx
+models/checkpoints/
+models/saved_models/
+
+# Model artifacts
+*.pkl
+*.joblib
+*.model
+*.weights
+
+# Data files (keep structure, ignore actual data)
+data/*.csv
+!data/mock_flood_risk_data.csv
+data/*.json
+data/*.parquet
+data/*.xlsx
+data/*.xls
+data/raw/
+data/processed/
+data/external/
+data/interim/
+data/temp/
+
+# Training artifacts
+mlruns/
+.mlflow/
+wandb/
+tensorboard_logs/
+.neptune/
+
+# ==============================================================================
+# LOGS & MONITORING
+# ==============================================================================
+# Application logs
+logs/*.log
+logs/*.out
+logs/*.err
+*.log
+*.log.*
+
+# Monitoring data
+metrics/
+monitoring/
+.prometheus/
+
+# ==============================================================================
+# WEB FRAMEWORK (FLASK)
+# ==============================================================================
+# Flask stuff
+instance/
+.webassets-cache
+
+# Flask-Migrate
+migrations/
+
+# ==============================================================================
+# API KEYS & CREDENTIALS
+# ==============================================================================
+# API credentials
+*_credentials.json
+*_config.json
+api_keys.txt
+secrets.txt
+.secrets/
+
+# SSL certificates
+*.pem
+*.key
+*.crt
+*.cert
+*.p12
+*.pfx
+
+# ==============================================================================
+# CACHING & TEMPORARY FILES
+# ==============================================================================
+# Redis dumps
+dump.rdb
+*.rdb
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+.cache/
+cache/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# ==============================================================================
+# DEVELOPMENT TOOLS
+# ==============================================================================
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Text editor backups
+*.bak
+*.orig
+*.rej
+
+# ==============================================================================
+# DOCKER & DEPLOYMENT
+# ==============================================================================
+# Docker
+.dockerignore
+docker-compose.override.yml
+.docker/
+
+# Deployment artifacts
+deployment/
+k8s-deployments/
+.kubernetes/
+helm-charts/values-*.yaml
+
+# ==============================================================================
+# NOTIFICATION SERVICE FILES (SMS ONLY)
+# ==============================================================================
+# Twilio local config
+.twilio-cli/
+twilio_config.json
+
+# ==============================================================================
+# WEATHER DATA & EXTERNAL APIS
+# ==============================================================================
+# Downloaded weather data
+weather_data/
+forecast_data/
+external_data/
+
+# API response caches
+api_cache/
+.api_cache/
+weather_cache.json
+
+# ==============================================================================
+# TESTING
+# ==============================================================================
+# Test databases
+test_*.db
+test_*.sqlite
+
+# Test outputs
+test_output/
+test_reports/
+.coverage_html/
+
+# ==============================================================================
+# BACKUP FILES
+# ==============================================================================
+# Backup files
+*.backup
+*.bck
+backups/
+db_backup/
+
+# Old versions
+*_old.*
+*_backup.*
+*.old
+
+# ==============================================================================
+# PROJECT SPECIFIC
+# ==============================================================================
+# Old requirements and readme files
+requirements_old.txt
+requirements_new.txt
+README_old.md
+README_new.md
+
+# Development database
+flood_risk_dev.db
+
+# Local configuration overrides
+local_settings.py
+local_config.py
+
+# Generated documentation
+docs/_build/
+docs/build/
+
+# Performance profiling
+*.prof
+profiling_results/
+
+# ==============================================================================
+# KEEP THESE FILES (NEGATIVE PATTERNS)
+# ==============================================================================
+# Keep essential data files
+!data/mock_flood_risk_data.csv
+!.env.example
+!requirements.txt
+!README.md
+
+# Keep empty directories with .gitkeep
+!**/.gitkeep
+
+# Keep essential config files
+!config/*.py
+!tests/__init__.py
+
+# ==============================================================================
+# FOLDER-SPECIFIC IGNORES
+# ==============================================================================
+# Ignore everything in these folders except structure
+logs/*
+!logs/.gitkeep
+
+data/downloads/
+data/cache/
+data/tmp/

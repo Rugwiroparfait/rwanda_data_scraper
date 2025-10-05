@@ -1,0 +1,21 @@
+# Web framework
+Flask==3.0.3
+Flask-SQLAlchemy==3.1.1
+# For making HTTP requests to Meteo Rwanda pages or APIs
+requests==2.32.3
+
+# For parsing HTML (tables, tags, etc.)
+beautifulsoup4==4.12.3
+
+# For handling structured data (optional CSV saving)
+pandas==2.2.2
+
+# For database ORM (to store real data without faking)
+SQLAlchemy==2.0.30
+
+# For scheduling periodic scrapes (optional)
+APScheduler==3.10.4
+
+# For environment variables (optional but good practice)
+python-dotenv==1.0.1
+
